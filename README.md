@@ -120,15 +120,4 @@ https://blossombeautysalon.free.nf/wp/
 - Quora screenshots
 
 ## Project Objective
-
-To gain practical experience in website development, SEO, content marketing and social media marketing through a beauty salon website project.
-
-
-
-
-
-
-
-
-
 To gain practical experience in website development, SEO, content marketing and social media marketing through a beauty salon website project.
